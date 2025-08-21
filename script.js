@@ -1,4 +1,4 @@
-// Real Drone Works — scripts
+// Real Drone Works — scripts (white/blue theme)
 (function(){
   const year = document.getElementById('year');
   if (year) year.textContent = new Date().getFullYear();
@@ -10,13 +10,6 @@
     burger.addEventListener('click', () => links.classList.toggle('show'));
     links.querySelectorAll('a').forEach(a => a.addEventListener('click', ()=> links.classList.remove('show')));
   }
-
-  // Theme toggle
-  const toggle = document.getElementById('theme-toggle');
-  const root = document.documentElement;
-  function setTheme(t){ root.setAttribute('data-theme', t); localStorage.setItem('theme', t); toggle.textContent = t==='light' ? '☀' : '☾'; }
-  setTheme(localStorage.getItem('theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark':'light'));
-  toggle && toggle.addEventListener('click',()=> setTheme(root.getAttribute('data-theme') === 'light' ? 'dark':'light'));
 
   // Reveal on scroll
   const ell = document.querySelectorAll('.reveal');

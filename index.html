@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Real Drone Works — Aerial Imaging, Mapping & Media</title>
   <meta name="description" content="Real Drone Works delivers cinematic aerial media, precision mapping, inspections, and surveying — safely, fast, and on-budget." />
-  <meta name="theme-color" content="#0ea5e9" />
+  <meta name="theme-color" content="#0a66ff" />
   <meta property="og:title" content="Real Drone Works" />
   <meta property="og:description" content="Cinematic aerial media, precision mapping & inspections." />
   <meta property="og:type" content="website" />
@@ -16,26 +16,23 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css" />
   <script defer src="script.js"></script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "Real Drone Works",
-    "url": "https://your-domain.com",
-    "logo": "https://your-domain.com/assets/logo.svg",
-    "sameAs": [
-      "https://www.instagram.com/your-handle",
-      "https://www.linkedin.com/company/your-handle",
-      "https://www.youtube.com/@your-handle"
-    ]
-  }
+
+  <!-- Google Translate: EN default, ES one-click -->
+  <script>
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement(
+        {pageLanguage: 'en', includedLanguages: 'es', autoDisplay: false},
+        'translate-dropdown'
+      );
+    }
   </script>
+  <script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 </head>
 <body>
   <header class="site-header" id="top">
     <div class="container nav">
-      <a class="brand" href="#hero">
-        <img src="assets/logo.svg" alt="Real Drone Works" width="36" height="36">
+      <a class="brand" href="#hero" aria-label="Real Drone Works">
+        <img src="assets/logo-blue.svg" alt="" width="36" height="36">
         <span>Real Drone Works</span>
       </a>
       <nav class="nav-links" id="nav-links">
@@ -46,7 +43,7 @@
         <a href="#pricing">Pricing</a>
         <a href="#about">About</a>
         <a href="#contact" class="cta">Contact</a>
-        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">☾</button>
+        <div id="translate-dropdown" class="translate"></div>
       </nav>
       <button class="hamburger" id="hamburger" aria-label="Open Menu">
         <span></span><span></span><span></span>
@@ -57,8 +54,8 @@
   <section class="hero" id="hero">
     <div class="container hero-grid">
       <div class="hero-copy">
-        <h1><span class="accent">Next‑level</span> drone imaging for brands, builders & beyond.</h1>
-        <p class="lead">Cinematic aerial media, precision mapping, inspections, and surveying — flown by certified pilots with enterprise‑grade fleets.</p>
+        <h1><span class="accent">Next-level</span> drone imaging for brands, builders & beyond.</h1>
+        <p class="lead">Cinematic aerial media, precision mapping, inspections, and surveying — flown by certified pilots with enterprise-grade fleets.</p>
         <div class="actions">
           <a href="#contact" class="btn primary">Get a quote</a>
           <a href="#portfolio" class="btn ghost">See our work</a>
@@ -67,12 +64,12 @@
           <li>Licensed & insured</li>
           <li>Night & urban ops</li>
           <li>4K/6K cinema</li>
-          <li>Sub‑cm mapping</li>
+          <li>Sub-cm mapping</li>
         </ul>
       </div>
       <div class="hero-art">
-        <img src="assets/hero-bg.svg" alt="" class="hero-bg" />
-        <img src="assets/drone-iso.svg" alt="Drone" class="drone" />
+        <img src="assets/hero-bg-light.svg" alt="" class="hero-bg" />
+        <img src="assets/drone-iso-blue.svg" alt="Drone" class="drone" />
         <div class="badge">24h Turnaround</div>
       </div>
     </div>
@@ -82,14 +79,14 @@
   <section class="section" id="services">
     <div class="container">
       <h2>Services</h2>
-      <p class="section-lead">End‑to‑end aerial solutions — from a single hero shot to enterprise inspections.</p>
+      <p class="section-lead">End-to-end aerial solutions — from a single hero shot to enterprise inspections.</p>
       <div class="cards">
         <article class="card reveal">
           <h3>Commercial Filming</h3>
-          <p>Promos, ads, events & real estate. Dual‑operator options, D‑Log, and cinematic flight paths.</p>
+          <p>Promos, ads, events & real estate. Dual-operator options, D-Log, and cinematic flight paths.</p>
           <ul>
             <li>4K/6K RAW/Log</li>
-            <li>FPV & cine‑lifters</li>
+            <li>FPV & cine-lifters</li>
             <li>Storyboarding & post</li>
           </ul>
         </article>
@@ -113,16 +110,16 @@
         </article>
         <article class="card reveal">
           <h3>Real Estate</h3>
-          <p>Compelling listings: fly‑throughs, neighborhood highlights, amenity showcases, quick delivery.</p>
+          <p>Compelling listings: fly-throughs, neighborhood highlights, amenity showcases, quick delivery.</p>
           <ul>
-            <li>MLS‑ready edits</li>
+            <li>MLS-ready edits</li>
             <li>Twilight & night ops</li>
-            <li>Floorplan add‑ons</li>
+            <li>Floorplan add-ons</li>
           </ul>
         </article>
         <article class="card reveal">
           <h3>Construction</h3>
-          <p>Site overviews, timelapse captures, as‑built documentation & stakeholder updates.</p>
+          <p>Site overviews, timelapse captures, as-built documentation & stakeholder updates.</p>
           <ul>
             <li>Weekly/Monthly flights</li>
             <li>360º panoramas</li>
@@ -135,7 +132,7 @@
           <ul>
             <li>Permits & coordination</li>
             <li>Risk assessment</li>
-            <li>Multi‑drone teams</li>
+            <li>Multi-drone teams</li>
           </ul>
         </article>
       </div>
@@ -199,7 +196,7 @@
           <h3>Pro</h3>
           <p class="price"><span>€</span>1,200</p>
           <ul>
-            <li>Half‑day shoot</li>
+            <li>Half-day shoot</li>
             <li>FPV + Cinema drone</li>
             <li>2x revisions</li>
           </ul>
@@ -209,7 +206,7 @@
           <h3>Enterprise</h3>
           <p class="price">Custom</p>
           <ul>
-            <li>Multi‑day ops</li>
+            <li>Multi-day ops</li>
             <li>Mapping & inspections</li>
             <li>Stakeholder reporting</li>
           </ul>
@@ -224,12 +221,12 @@
     <div class="container about">
       <div>
         <h2>About Real Drone Works</h2>
-        <p>We’re a team of certified pilots, filmmakers, and engineers delivering elite aerial imaging and data products. Safety is non‑negotiable; creativity is our edge.</p>
+        <p>We’re a team of certified pilots, filmmakers, and engineers delivering elite aerial imaging and data products. Safety is non-negotiable; creativity is our edge.</p>
         <ul class="ticks">
           <li>Licensed pilots & full liability insurance</li>
           <li>Enterprise fleet: Cine, RTK, Thermal & FPV</li>
-          <li>Zero‑incident safety record</li>
-          <li>Fast turnaround & on‑time delivery</li>
+          <li>Zero-incident safety record</li>
+          <li>Fast turnaround & on-time delivery</li>
         </ul>
       </div>
       <div class="stats">
@@ -298,7 +295,7 @@
   <footer class="site-footer">
     <div class="container footer">
       <a class="brand" href="#top">
-        <img src="assets/logo.svg" alt="Real Drone Works" width="28" height="28">
+        <img src="assets/logo-blue.svg" alt="Real Drone Works" width="28" height="28">
         <span>Real Drone Works</span>
       </a>
       <p>© <span id="year"></span> Real Drone Works. All rights reserved.</p>
